@@ -1,0 +1,1 @@
+this is the React project for the vernal institute of religion.
